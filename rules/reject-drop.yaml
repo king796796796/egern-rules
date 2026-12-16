@@ -1,4 +1,5 @@
 domain_set:
+  - "aepxlg.adobe.com"
   - "api.segment.io"
   - "data.bilibili.com"
   - "dataflow.biliapi.com"
