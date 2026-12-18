@@ -6,7 +6,6 @@ domain_set:
   - "upos-sz-302kodo.bilivideo.com"
   - "upos-sz-302ppio.bilivideo.com"
 domain_suffix_set:
-  - "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - "bsccdn.net"
   - "bvmlt.top"
   - "cdnnodedns.cn"
@@ -43,5 +42,5 @@ domain_suffix_set:
   - "yfp2p.net"
   - "yirujs.com"
 domain_keyword_set:
-  - "-p2p.pull.yximgs.com"
   - "-p2p-v2.pull.yximgs.com"
+  - "-p2p.pull.yximgs.com"
