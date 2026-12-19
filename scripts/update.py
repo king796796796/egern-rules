@@ -18,6 +18,7 @@ FILES = {
     "cdn-nonip": "non_ip-cdn", "telegram-nonip": "non_ip-telegram",
     "global-nonip": "non_ip-global", "domestic-nonip": "non_ip-domestic",
     "reject-ip": "ip-reject", "telegram-ip": "ip-telegram",
+    "ios-cn": "ios-cn", "ios-proxy": "ios-proxy",
 }
 SOURCES = {name: BASE + filename + ".srs" for name, filename in FILES.items()}
 SOURCES.update({
